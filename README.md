@@ -1,6 +1,6 @@
 # Harshit Jakati | Developer Portfolio
 
-[Open the portfolio](https://hjakxx.github.io/portfolio/) · [View my résumé](./Harshit_Resume.pdf)
+[Open the portfolio](https://hjakxx.github.io/portfolio/) · [View my resume](./Harshit_Resume.pdf)
 
 Explore my projects, publications, education, and technical skills in a browser workspace inspired by VS Code. Select a file in the Explorer to open its tab, or type `help` in the terminal to discover the available commands.
 
